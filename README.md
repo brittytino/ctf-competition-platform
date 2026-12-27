@@ -227,7 +227,7 @@ If you encounter issues:
 
 ## 📄 License
 
-This project is for educational purposes. See LICENSE file for details.
+[MIT](LICENSE)
 
 ## 🤝 Contributing
 
